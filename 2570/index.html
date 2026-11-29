@@ -27,17 +27,14 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
 .status-uploading{background:#ffe0b2;color:#e65100}
 .status-success{background:#c8e6c9;color:#2e7d32}
 .status-error{background:#ffcdd2;color:#c62828}
-
 .link-box{margin-top:8px;padding:8px 10px;background:#f1f3f4;border-radius:6px;display:flex;align-items:center;justify-content:space-between;gap:8px}
 .gdoc-link{color:#1a73e8;text-decoration:none;font-size:12.5px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
 .gdoc-link:hover{text-decoration:underline}
 .btn-copy{background:#fff;border:1px solid rgba(0,0,0,0.1);color:#5f6368;cursor:pointer;padding:5px 10px;border-radius:6px;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:500;transition:all .2s;box-shadow:0 1px 2px rgba(0,0,0,0.05)}
 .btn-copy:hover{background:#f8f9fa;color:#1a1a18;border-color:rgba(0,0,0,0.25)}
-
 .btn-primary{display:flex;width:100%;padding:14px;background:#1a1a18;color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:500;cursor:pointer;margin-top:1.5rem;transition:background .2s;align-items:center;justify-content:center;gap:8px}
 .btn-primary:hover{background:#333}
 .btn-primary:disabled{background:#ccc;cursor:not-allowed}
-
 .swg-group{display:flex;align-items:center;gap:0;margin-bottom:1rem;border:1.5px solid rgba(0,0,0,0.15);border-radius:8px;overflow:hidden;background:#fff;transition:border-color .2s}
 .swg-group:focus-within{border-color:#1a1a18;box-shadow:0 0 0 3px rgba(26,26,24,0.08)}
 .swg-prefix,.swg-suffix{padding:10px 12px;background:#f5f5f2;font-size:14px;font-weight:500;color:#444;white-space:nowrap;border:none;flex-shrink:0}
@@ -45,65 +42,44 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
 .swg-suffix{border-left:1px solid rgba(0,0,0,0.1)}
 #swg-number{flex:1;border:none;outline:none;padding:10px 10px;font-size:15px;font-weight:600;color:#1a1a18;background:#fff;text-align:center;min-width:60px;letter-spacing:.03em}
 #swg-number::placeholder{color:#bbb;font-weight:400;font-size:13px}
-
 .sheet-status{margin-top:6px;padding:7px 10px;border-radius:6px;font-size:12.5px;display:flex;align-items:center;gap:6px}
 .sheet-status.ok{background:#e8f5e9;color:#2e7d32}
 .sheet-status.err{background:#ffebee;color:#c62828}
 .sheet-status.dup{background:#fff8e1;color:#e65100}
 .sheet-status.updating{background:#fff3e0;color:#e65100}
-
 .btn-toggle-log{background:none;border:none;color:#1a73e8;cursor:pointer;font-size:12px;font-weight:500;display:flex;align-items:center;gap:4px}
 .btn-toggle-log:hover{text-decoration:underline}
 .log-container{display:none;margin-top:8px}
 #debug-log{background:#222;color:#0f0;font-family:monospace;padding:12px;border-radius:8px;max-height:180px;overflow-y:auto;font-size:12px;white-space:pre-wrap}
-
 .folder-info-box{font-size:12.5px;color:#5f6368;margin-top:6px;display:flex;align-items:center;gap:4px}
 .folder-link{color:#1a73e8;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:2px}
 .folder-link:hover{text-decoration:underline}
-
 .info-note{font-size:12px;color:#888;margin-top:6px;display:flex;align-items:flex-start;gap:5px;line-height:1.5}
 .info-note i{margin-top:1px;flex-shrink:0}
-
 .btn-settings{background:none;border:none;color:#666;cursor:pointer;font-size:12px;font-weight:500;display:flex;align-items:center;gap:4px;padding:8px 12px;border-radius:6px;transition:all .2s;position:fixed;bottom:20px;right:20px;background:#fff;border:1px solid rgba(0,0,0,0.1);box-shadow:0 1px 3px rgba(0,0,0,0.1)}
 .btn-settings:hover{background:#f0f0f0;color:#1a1a18}
-
 .settings-overlay{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);z-index:999;align-items:center;justify-content:center}
 .settings-overlay.active{display:flex}
-
 .settings-modal{background:#fff;border-radius:12px;padding:0;width:90%;max-width:600px;max-height:90vh;overflow-y:auto;box-shadow:0 10px 40px rgba(0,0,0,0.2);animation:slideUp .3s ease-out}
-
-@keyframes slideUp {
-  from{transform:translateY(20px);opacity:0}
-  to{transform:translateY(0);opacity:1}
-}
-
+@keyframes slideUp{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}
 .settings-header{padding:1.5rem;border-bottom:1px solid rgba(0,0,0,0.1);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fff}
 .settings-header h2{font-size:18px;margin:0;display:flex;align-items:center;gap:8px}
 .btn-close-settings{background:none;border:none;color:#666;cursor:pointer;font-size:18px;padding:0;display:flex;align-items:center;justify-content:center}
 .btn-close-settings:hover{color:#1a1a18}
-
 .settings-content{padding:1.5rem}
 .setting-group{margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(0,0,0,0.07)}
 .setting-group:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
-
 .setting-label{font-size:13px;font-weight:600;color:#1a1a18;margin-bottom:6px;display:flex;align-items:center;gap:4px}
 .setting-label i{color:#666}
-
 .setting-input{width:100%;padding:10px 12px;border:1px solid rgba(0,0,0,0.15);border-radius:6px;font-size:13px;font-family:monospace;background:#f9f9f9;color:#1a1a18;margin-bottom:4px}
 .setting-input:focus{outline:none;border-color:#1a1a18;background:#fff}
-
 .setting-note{font-size:11px;color:#888;margin-top:4px;line-height:1.4}
-.setting-note a{color:#1a73e8;text-decoration:none}
-.setting-note a:hover{text-decoration:underline}
-
 .btn-settings-save{display:flex;width:100%;padding:12px;background:#1a1a18;color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;margin-top:1rem;align-items:center;justify-content:center;gap:6px}
 .btn-settings-save:hover{background:#333}
-
 .btn-settings-reset{display:flex;width:100%;padding:10px;background:#ffebee;color:#c62828;border:1px solid #ffcdd2;border-radius:8px;font-size:13px;font-weight:500;cursor:pointer;margin-top:8px;align-items:center;justify-content:center;gap:6px}
 .btn-settings-reset:hover{background:#ffcdd2}
-
 .alert-success{padding:10px 12px;background:#e8f5e9;color:#2e7d32;border-radius:6px;font-size:12px;margin-top:8px;display:none;animation:fadeIn .3s}
-@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
 .alert-success.show{display:block}
 </style>
 </head>
@@ -114,18 +90,14 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
     <span><i class="ti ti-file-text"></i> ระบบแปลงไฟล์ Word เป็น Google Docs พร้อมส่ง link ขึ้นระบบ Dashboard แผนงานดับไฟ โดย ศจฟ.(น1)</span>
   </h1>
   <p style="font-size:13px;color:#666;margin:-1rem 0 1.25rem 0;font-weight:500;">ปีงบประมาณ 2570</p>
-
   <div class="card">
-    <div class="section-label"><i class="ti ti-file-upload"></i> </div>
     <div class="dropzone" id="dropzone">
       <i class="ti ti-cloud-upload"></i>
       <p style="font-size:14px; font-weight:500;">ลากไฟล์เอกสารมาวางที่นี่ หรือคลิกเพื่อเลือกไฟล์</p>
       <p style="font-size:12px; color:#666; margin-top:4px;">รองรับการแปลงไฟล์ .docx, .doc, .txt เป็น Google Docs อัตโนมัติ</p>
       <input type="file" id="file-input" multiple />
     </div>
-
     <div class="file-list" id="file-list"></div>
-
     <div style="margin-top:1.25rem; padding-top:1.25rem; border-top:1px solid rgba(0,0,0,0.07);">
       <div class="section-label" style="margin-bottom:8px;"><span style="display:flex;align-items:center;gap:6px;"><i class="ti ti-hash"></i> กรอกเลขที่ SWG ที่ท่านจองไว้ </span></div>
       <div class="swg-group">
@@ -138,29 +110,21 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
         <span>ระบบจะค้นหาแถวที่มีเลขที่ SWG ตรงกับ <strong>ศน.1-[เลขที่]/<span id="year-display">2027</span></strong> ของแผ่นงาน แล้วนำลิงก์ Google Docs ไปใส่ในแผนงานดับไฟโดยอัตโนมัติ</span>
       </div>
     </div>
-
     <button class="btn-primary" id="btn-upload" disabled>
       <i class="ti ti-file-import"></i> แปลงเป็น Google Docs พร้อมส่ง link ขึ้น Dashboard
     </button>
   </div>
-
   <div class="card" style="background:#f5f5f5; border:none; padding:1rem 1.5rem;">
     <div class="section-label" style="color:#aaa; margin-bottom:0;">
       <span style="display:flex; align-items:center; gap:6px;"><i class="ti ti-terminal-2"></i> บันทึกการทำงาน (Logs)</span>
-      <button class="btn-toggle-log" id="btn-toggle-log" onclick="toggleLog()" style="color:#555;">
-        <i class="ti ti-eye"></i> แสดง Logs
-      </button>
+      <button class="btn-toggle-log" id="btn-toggle-log" onclick="toggleLog()" style="color:#555;"><i class="ti ti-eye"></i> แสดง Logs</button>
     </div>
     <div class="log-container" id="log-container">
       <div id="debug-log">ระบบพร้อมทำงาน (ปี 2570)</div>
     </div>
   </div>
 </div>
-
-<button class="btn-settings" id="btn-settings-toggle">
-  <i class="ti ti-settings"></i> Settings
-</button>
-
+<button class="btn-settings" id="btn-settings-toggle"><i class="ti ti-settings"></i> Settings</button>
 <div class="settings-overlay" id="settings-overlay">
   <div class="settings-modal">
     <div class="settings-header">
@@ -170,359 +134,116 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
     <div class="settings-content">
       <div class="setting-group">
         <div class="setting-label"><i class="ti ti-brand-google"></i> Apps Script Web App URL</div>
-        <input type="text" id="setting-web-app-url" class="setting-input" placeholder="https://script.google.com/macros/s/..."/>
-        <div class="setting-note">ลิงค์สำหรับเรียกใช้งาน Google Apps Script โดยตรง</div>
+        <input type="text" id="setting-web-app-url" class="setting-input"/>
       </div>
       <div class="setting-group">
         <div class="setting-label"><i class="ti ti-table"></i> Google Sheet ID</div>
-        <input type="text" id="setting-sheet-id" class="setting-input" placeholder="Sheet ID"/>
-        <div class="setting-note">ID ของ Google Sheet ที่เก็บข้อมูลหลัก</div>
+        <input type="text" id="setting-sheet-id" class="setting-input"/>
       </div>
       <div class="setting-group">
         <div class="setting-label"><i class="ti ti-folder"></i> Google Drive Folder ID</div>
-        <input type="text" id="setting-folder-id" class="setting-input" placeholder="Folder ID"/>
-        <div class="setting-note">ID โฟลเดอร์พื้นฐาน สำหรับจัดเก็บไฟล์ที่อัปโหลด</div>
+        <input type="text" id="setting-folder-id" class="setting-input"/>
       </div>
       <div class="setting-group">
-        <div class="setting-label"><i class="ti ti-calendar"></i> ปีค.ศ. (Gregorian Year)</div>
-        <input type="number" id="setting-gregorian-year" class="setting-input" placeholder="2027" min="2000"/>
-        <div class="setting-note">ปีค.ศ. สำหรับเลขที่ SWG (เช่น 2027 สำหรับ .../2027)</div>
+        <div class="setting-label"><i class="ti ti-calendar"></i> ปีค.ศ.</div>
+        <input type="number" id="setting-gregorian-year" class="setting-input" min="2000"/>
       </div>
       <div class="setting-group">
-        <div class="setting-label"><i class="ti ti-calendar-event"></i> ปีพ.ศ. (Buddhist Year)</div>
-        <input type="number" id="setting-buddhist-year" class="setting-input" placeholder="2570" min="2500"/>
-        <div class="setting-note">ปีพ.ศ. สำหรับชื่อแผ่นงาน (เช่น มกราคม 2570)</div>
+        <div class="setting-label"><i class="ti ti-calendar-event"></i> ปีพ.ศ.</div>
+        <input type="number" id="setting-buddhist-year" class="setting-input" min="2500"/>
       </div>
       <div class="setting-group">
-        <div class="setting-label"><i class="ti ti-list-details"></i> ชื่อแผ่นงาน (Tab Names) - ตามลำดับเดือน</div>
-        <div style="background:#f9f9f9;border-radius:6px;padding:10px;font-size:12px;margin-bottom:8px;">
-          <input type="text" id="setting-month-0" class="setting-input" placeholder="มกราคม 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-1" class="setting-input" placeholder="กุมภาพันธ์ 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-2" class="setting-input" placeholder="มีนาคม 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-3" class="setting-input" placeholder="เมษายน 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-4" class="setting-input" placeholder="พฤษภาคม 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-5" class="setting-input" placeholder="มิถุนายน 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-6" class="setting-input" placeholder="กรกฎาคม 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-7" class="setting-input" placeholder="สิงหาคม 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-8" class="setting-input" placeholder="กันยายน 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-9" class="setting-input" placeholder="ตุลาคม 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-10" class="setting-input" placeholder="พฤศจิกายน 2570" style="margin-bottom:6px;"/>
-          <input type="text" id="setting-month-11" class="setting-input" placeholder="ธันวาคม 2570"/>
+        <div class="setting-label"><i class="ti ti-list-details"></i> ชื่อแผ่นงาน</div>
+        <div style="background:#f9f9f9;border-radius:6px;padding:10px;font-size:12px;">
+          <input type="text" id="setting-month-0" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-1" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-2" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-3" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-4" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-5" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-6" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-7" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-8" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-9" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-10" class="setting-input" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-11" class="setting-input"/>
         </div>
-        <div class="setting-note">ต้องตรงกับชื่อแผ่นงานใน Google Sheet ทุกประการ (รวมปี)</div>
       </div>
       <div class="setting-group">
-        <div class="setting-label"><i class="ti ti-columns"></i> Column References</div>
-        <label style="display:block;font-size:12px;color:#666;margin-bottom:8px;"><strong>คอลัมน์ค้นหา SWG (ปกติคือ D):</strong></label>
+        <div class="setting-label"><i class="ti ti-columns"></i> Column</div>
         <input type="text" id="setting-col-search" class="setting-input" placeholder="D" maxlength="2"/>
-        <label style="display:block;font-size:12px;color:#666;margin-top:10px;margin-bottom:8px;"><strong>คอลัมน์บันทึกลิงค์ (ปกติคือ S):</strong></label>
-        <input type="text" id="setting-col-url" class="setting-input" placeholder="S" maxlength="2"/>
+        <input type="text" id="setting-col-url" class="setting-input" placeholder="S" maxlength="2" style="margin-top:8px;"/>
       </div>
       <button class="btn-settings-save" id="btn-settings-save"><i class="ti ti-check"></i> บันทึกการตั้งค่า</button>
-      <button class="btn-settings-reset" id="btn-settings-reset"><i class="ti ti-refresh"></i> รีเซ็ตเป็นค่าเริ่มต้น</button>
-      <div class="alert-success" id="alert-save-success"><i class="ti ti-check"></i> บันทึกการตั้งค่าสำเร็จ</div>
+      <button class="btn-settings-reset" id="btn-settings-reset"><i class="ti ti-refresh"></i> รีเซ็ต</button>
+      <div class="alert-success" id="alert-save-success">บันทึกสำเร็จ</div>
     </div>
   </div>
 </div>
-
 <script>
 const DEFAULT_SETTINGS = {
-  webAppUrl: 'https://script.google.com/macros/s/AKfycbxp2mRmSl9u31xypxkxxVK0R9vAXfJn3O5RGR2eVSSFxrel1ZyJtXTLh4NowAEHMJF6iQ/exec',
+  webAppUrl: 'https://script.google.com/macros/s/AKfycbx2nrjJjBDVrXLY_FrVyrJLJQ0XkrC9la-MgfnTwBQhWExZYyfXt-0Brp7E1g8K9shbmA/exec',
   sheetId: '1odWjpYapmUu__1agWj0rOmtLvrMrsGKka819BXGOwMM',
   folderId: '1v2gXhjCz0s31Z6kgnYgd0w_37K-iL7Z3',
   gregorianYear: 2027,
   buddhistYear: 2570,
-  monthNames: [
-    'มกราคม 2570','กุมภาพันธ์ 2570','มีนาคม 2570','เมษายน 2570',
-    'พฤษภาคม 2570','มิถุนายน 2570','กรกฎาคม 2570','สิงหาคม 2570',
-    'กันยายน 2570','ตุลาคม 2570','พฤศจิกายน 2570','ธันวาคม 2570'
-  ],
+  monthNames: ['มกราคม 2570','กุมภาพันธ์ 2570','มีนาคม 2570','เมษายน 2570','พฤษภาคม 2570','มิถุนายน 2570','กรกฎาคม 2570','สิงหาคม 2570','กันยายน 2570','ตุลาคม 2570','พฤศจิกายน 2570','ธันวาคม 2570'],
   colSearch: 'D',
   colUrl: 'S'
 };
-
-function loadSettings() {
-  const saved = localStorage.getItem('appSettings_2570');
-  return saved ? JSON.parse(saved) : DEFAULT_SETTINGS;
+function loadSettings(){const s=localStorage.getItem('appSettings_2570');return s?JSON.parse(s):DEFAULT_SETTINGS;}
+function saveSettings(s){localStorage.setItem('appSettings_2570',JSON.stringify(s));}
+function resetSettings(){saveSettings(DEFAULT_SETTINGS);location.reload();}
+function updateUIFromSettings(s){
+  document.getElementById('setting-web-app-url').value=s.webAppUrl;
+  document.getElementById('setting-sheet-id').value=s.sheetId;
+  document.getElementById('setting-folder-id').value=s.folderId;
+  document.getElementById('setting-gregorian-year').value=s.gregorianYear;
+  document.getElementById('setting-buddhist-year').value=s.buddhistYear;
+  document.getElementById('setting-col-search').value=s.colSearch;
+  document.getElementById('setting-col-url').value=s.colUrl;
+  for(let i=0;i<12;i++)document.getElementById('setting-month-'+i).value=s.monthNames[i];
+  document.getElementById('swg-year').textContent='/'+s.gregorianYear;
+  document.getElementById('year-display').textContent=s.gregorianYear;
 }
-function saveSettings(settings) {
-  localStorage.setItem('appSettings_2570', JSON.stringify(settings));
-}
-function resetSettings() {
-  saveSettings(DEFAULT_SETTINGS);
-  location.reload();
-}
-function updateUIFromSettings(settings) {
-  document.getElementById('setting-web-app-url').value = settings.webAppUrl;
-  document.getElementById('setting-sheet-id').value = settings.sheetId;
-  document.getElementById('setting-folder-id').value = settings.folderId;
-  document.getElementById('setting-gregorian-year').value = settings.gregorianYear;
-  document.getElementById('setting-buddhist-year').value = settings.buddhistYear;
-  document.getElementById('setting-col-search').value = settings.colSearch;
-  document.getElementById('setting-col-url').value = settings.colUrl;
-  for(let i=0; i<12; i++) document.getElementById('setting-month-' + i).value = settings.monthNames[i];
-  updateYearDisplay(settings.gregorianYear);
-}
-function updateYearDisplay(year) {
-  document.getElementById('swg-year').textContent = '/' + year;
-  document.getElementById('year-display').textContent = year;
-}
-
-const settings_overlay = document.getElementById('settings-overlay');
-document.getElementById('btn-settings-toggle').addEventListener('click', () => settings_overlay.classList.add('active'));
-document.getElementById('btn-close-settings').addEventListener('click', () => settings_overlay.classList.remove('active'));
-settings_overlay.addEventListener('click', (e) => { if (e.target === settings_overlay) settings_overlay.classList.remove('active'); });
-
-document.getElementById('btn-settings-save').addEventListener('click', () => {
-  const newSettings = {
-    webAppUrl: document.getElementById('setting-web-app-url').value.trim(),
-    sheetId: document.getElementById('setting-sheet-id').value.trim(),
-    folderId: document.getElementById('setting-folder-id').value.trim(),
-    gregorianYear: parseInt(document.getElementById('setting-gregorian-year').value) || 2027,
-    buddhistYear: parseInt(document.getElementById('setting-buddhist-year').value) || 2570,
-    monthNames: [],
-    colSearch: document.getElementById('setting-col-search').value.trim().toUpperCase() || 'D',
-    colUrl: document.getElementById('setting-col-url').value.trim().toUpperCase() || 'S'
-  };
-  for(let i=0; i<12; i++) newSettings.monthNames.push(document.getElementById('setting-month-' + i).value.trim());
-  saveSettings(newSettings);
-  Object.assign(SETTINGS, newSettings);
-  updateUIFromSettings(SETTINGS);
-  const alert = document.getElementById('alert-save-success');
-  alert.classList.add('show');
-  setTimeout(() => alert.classList.remove('show'), 2000);
-  setTimeout(() => settings_overlay.classList.remove('active'), 800);
-  dbg('✓ บันทึกการตั้งค่าสำเร็จ');
-});
-document.getElementById('btn-settings-reset').addEventListener('click', () => {
-  if (confirm('ต้องการรีเซ็ตการตั้งค่าทั้งหมดเป็นค่าเริ่มต้นหรือไม่?')) resetSettings();
-});
-
-let SETTINGS = loadSettings();
-const WEB_APP_URL = SETTINGS.webAppUrl;
-const SHEET_ID = SETTINGS.sheetId;
-const SHEET_TAB_NAMES = SETTINGS.monthNames;
-const MONTHS = ['01_มกราคม','02_กุมภาพันธ์','03_มีนาคม','04_เมษายน','05_พฤษภาคม','06_มิถุนายน','07_กรกฎาคม','08_สิงหาคม','09_กันยายน','10_ตุลาคม','11_พฤศจิกายน','12_ธันวาคม'];
-
-let filesArray = [];
-const dropzone = document.getElementById('dropzone');
-const fileInput = document.getElementById('file-input');
-const fileList = document.getElementById('file-list');
-const btnUpload = document.getElementById('btn-upload');
-const debugLog = document.getElementById('debug-log');
-const logContainer = document.getElementById('log-container');
-const swgInput = document.getElementById('swg-number');
-
-function normalizeSwgNumber(raw) {
-  const digits = String(raw || '').trim().replace(/\D/g, '');
-  if (!digits) return '';
-  return digits.padStart(3, '0');
-}
-function buildSwgFull(rawNumber) {
-  const num = normalizeSwgNumber(rawNumber);
-  if (!num) return '';
-  return `ศน.1-${num}/${SETTINGS.gregorianYear}`;
-}
-function dbg(msg) {
-  const t = new Date().toLocaleTimeString();
-  debugLog.innerText += `\n[${t}] ${msg}`;
-  debugLog.scrollTop = debugLog.scrollHeight;
-}
-function toggleLog() {
-  const btn = document.getElementById('btn-toggle-log');
-  if (logContainer.style.display === 'block') {
-    logContainer.style.display = 'none';
-    btn.innerHTML = '<i class="ti ti-eye"></i> แสดง Logs';
-  } else {
-    logContainer.style.display = 'block';
-    btn.innerHTML = '<i class="ti ti-eye-off"></i> ซ่อน Logs';
-  }
-}
-
-dropzone.addEventListener('click', () => fileInput.click());
-dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.style.background = '#f0f0f0'; });
-dropzone.addEventListener('dragleave', () => dropzone.style.background = '#fafafa');
-dropzone.addEventListener('drop', (e) => { e.preventDefault(); dropzone.style.background = '#fafafa'; handleFiles(e.dataTransfer.files); });
-fileInput.addEventListener('change', () => handleFiles(fileInput.files));
-
-function isConvertible(fileName) {
-  const ext = fileName.split('.').pop().toLowerCase();
-  return ['docx', 'doc', 'txt', 'odt'].includes(ext);
-}
-function getMonthIndex(fileName) {
-  const nameUpper = fileName.toUpperCase();
-  for(let i=0; i<MONTHS.length; i++) {
-    if(nameUpper.includes(MONTHS[i].split('_')[1].toUpperCase())) return i;
-  }
-  const abbr = {'ม.ค.':0,'ก.พ.':1,'มี.ค.':2,'เม.ย.':3,'พ.ค.':4,'มิ.ย.':5,'ก.ค.':6,'ส.ค.':7,'ก.ย.':8,'ต.ค.':9,'พ.ย.':10,'ธ.ค.':11};
-  for (const [k,v] of Object.entries(abbr)) { if (fileName.includes(k)) return v; }
-  return new Date().getMonth();
-}
-function getYearTh(fileName) {
-  const yearMatch = fileName.match(/\d{4}/);
-  if(yearMatch) {
-    const year = parseInt(yearMatch[0]);
-    if(year >= 2500) return year;
-    return year + 543;
-  }
-  const y2 = fileName.match(/(?:^|\s)(\d{2})(?:\s|$)/);
-  if (y2) {
-    const n = parseInt(y2[1], 10);
-    if (n >= 50 && n <= 99) return 2500 + n;
-  }
-  return SETTINGS.buddhistYear;
-}
-function handleFiles(list) {
-  for(let file of list) {
-    if(file.size === 0) continue;
-    filesArray.push({
-      file, month: getMonthIndex(file.name), yearTh: getYearTh(file.name),
-      isConvertible: isConvertible(file.name), status: 'wait',
-      gdocUrl: null, sheetStatus: null, sheetStatusMsg: null,
-      serverFolderName: null, serverFolderUrl: null
-    });
-  }
-  render();
-  btnUpload.disabled = filesArray.length === 0;
-}
-function render() {
-  fileList.innerHTML = '';
-  filesArray.forEach((f) => {
-    const div = document.createElement('div');
-    div.className = 'file-item';
-    let statusClass = 'status-wait', statusText = 'รอ';
-    if(f.status === 'uploading') { statusClass = 'status-uploading'; statusText = 'กำลังอัปโหลด...'; }
-    if(f.status === 'success') { statusClass = 'status-success'; statusText = 'สำเร็จ'; }
-    if(f.status === 'error') { statusClass = 'status-error'; statusText = 'ผิดพลาด'; }
-    let linkHtml = f.gdocUrl ? `<div class="link-box"><a class="gdoc-link" href="${f.gdocUrl}" target="_blank">${f.gdocUrl}</a><button class="btn-copy" onclick="navigator.clipboard.writeText('${f.gdocUrl}')"><i class="ti ti-copy"></i> คัดลอก</button></div>` : '';
-    let sheetStatusHtml = '';
-    if(f.sheetStatus === 'ok') sheetStatusHtml = `<div class="sheet-status ok"><i class="ti ti-check"></i> อัปเดต Sheet สำเร็จ</div>`;
-    else if(f.sheetStatus === 'dup') sheetStatusHtml = `<div class="sheet-status dup"><i class="ti ti-alert-triangle"></i> ${f.sheetStatusMsg || 'พบข้อมูลซ้ำ'}</div>`;
-    else if(f.sheetStatus === 'updating') sheetStatusHtml = `<div class="sheet-status updating"><i class="ti ti-loader"></i> กำลังอัปเดต Sheet...</div>`;
-    else if(f.sheetStatus && (f.sheetStatus.startsWith('อัปเดต') || f.sheetStatus.includes('ผิดพลาด'))) sheetStatusHtml = `<div class="sheet-status err"><i class="ti ti-x"></i> ${f.sheetStatus}</div>`;
-    let folderHtml = f.serverFolderName ? `<div class="folder-info-box"><i class="ti ti-folder"></i> โฟลเดอร์: <a class="folder-link" href="${f.serverFolderUrl || '#'}" target="_blank">${f.serverFolderName}</a></div>` : '';
-    div.innerHTML = `<div class="file-row"><div class="file-info"><div class="file-name">${f.file.name}</div><div class="file-meta"><span>${(f.file.size/1024).toFixed(1)} KB</span><span>•</span><span>${MONTHS[f.month].split('_')[1]} ${f.yearTh}</span></div></div><span class="status-badge ${statusClass}">${statusText}</span></div>${linkHtml}${sheetStatusHtml}${folderHtml}`;
-    fileList.appendChild(div);
-  });
-}
-
-async function updateSheetColumnS(gdocUrl, swgNumber, monthIndex) {
-  const swgFull = buildSwgFull(swgNumber);
-  dbg(`กำลังค้นหา "${swgFull}" เริ่มจากเดือน ${SHEET_TAB_NAMES[monthIndex]} ถอยหลัง...`);
-  const payload = { action: 'updateSheet', sheetId: SHEET_ID, swgValue: swgFull, gdocUrl, fileMonth: monthIndex };
-  const response = await fetch(SETTINGS.webAppUrl, { method: 'POST', body: JSON.stringify(payload) });
-  return await response.json();
-}
-
-btnUpload.addEventListener('click', async () => {
-  const parentId = SETTINGS.folderId;
-  const swgNumber = normalizeSwgNumber(swgInput.value);
-  btnUpload.disabled = true;
-  dbg('--- เริ่มตรวจสอบข้อมูล ---');
-
-  if (swgNumber && filesArray.length > 0) {
-    const sampleMonthIdx = filesArray[0].month;
-    const swgFull = buildSwgFull(swgNumber);
-    dbg(`กำลังส่งคำขอตรวจสอบความซ้ำซ้อนของเลข SWG: ${swgFull}...`);
-    try {
-      const checkResponse = await fetch(SETTINGS.webAppUrl, {
-        method: 'POST',
-        body: JSON.stringify({ action: 'checkDuplicateSwg', sheetId: SHEET_ID, swgValue: swgFull, fileMonth: sampleMonthIdx })
-      });
-      const checkData = await checkResponse.json();
-      if (checkData.status === 'success' && checkData.count > 1) {
-        let details = checkData.matches.map(m => `แผ่นงาน "${m.sheet}" แถวที่ ${m.row}`).join('\n');
-        if (!confirm(`[คำเตือน!!] ตรวจพบเลขที่ SWG ซ้ำกัน ${checkData.count} แถว:\n\n${details}\n\nต้องการดำเนินการต่อหรือไม่?`)) {
-          dbg('❌ ผู้ใช้ยกเลิก');
-          btnUpload.disabled = false;
-          return;
-        }
-      } else {
-        dbg('✓ ไม่พบข้อมูลซ้ำซ้อนระดับอันตราย');
-      }
-    } catch (checkErr) {
-      dbg(`[ข้ามการเตือนซ้ำ] ${checkErr.message}`);
-    }
-  }
-
-  if(swgNumber) dbg(`เลขที่ SWG ที่จะอัปเดต: ${buildSwgFull(swgNumber)}`);
-  else dbg('ไม่ได้กรอกเลขที่ SWG → ข้ามการอัปเดต Google Sheet');
-
-  for(let i=0; i<filesArray.length; i++) {
-    const f = filesArray[i];
-    if(f.status !== 'wait') continue;
-    f.status = 'uploading';
-    render();
-    dbg(`กำลังอัปโหลด: ${f.file.name} (เดือน ${MONTHS[f.month]})`);
-    try {
-      const base64Data = await new Promise((resolve, reject) => {
-        const reader = new FileReader();
-        reader.readAsDataURL(f.file);
-        reader.onload = () => resolve(reader.result.split(',')[1]);
-        reader.onerror = e => reject(e);
-      });
-      const payload = {
-        name: f.file.name,
-        mimeType: f.file.type || 'application/octet-stream',
-        base64: base64Data,
-        parentId,
-        monthName: MONTHS[f.month],
-        yearTh: f.yearTh,
-        isConvertible: f.isConvertible
-      };
-      const response = await fetch(SETTINGS.webAppUrl, { method: 'POST', body: JSON.stringify(payload) });
-      const resData = await response.json();
-      if(resData.status === 'success') {
-        f.status = 'success';
-        f.gdocUrl = resData.url;
-        dbg(`สำเร็จ! ${f.file.name}`);
-        render();
-        if(swgNumber && f.gdocUrl) {
-          f.sheetStatus = 'updating';
-          render();
-          try {
-            const sheetRes = await updateSheetColumnS(f.gdocUrl, swgNumber, f.month);
-            if(sheetRes.status === 'success') {
-              f.sheetStatus = 'ok';
-              dbg(`อัปเดต Sheet สำเร็จ! ${sheetRes.row || ''} (ค้น ${sheetRes.searchedSheets || '?'} แผ่น)`);
-            } else if(sheetRes.status === 'duplicate') {
-              f.sheetStatus = 'dup';
-              f.sheetStatusMsg = sheetRes.message;
-              dbg(`แจ้งเตือน: ${sheetRes.message}`);
-            } else {
-              f.sheetStatus = `อัปเดต Sheet ไม่สำเร็จ: ${sheetRes.message || 'ไม่ทราบสาเหตุ'}`;
-              dbg(`Sheet error: ${sheetRes.message}`);
-              if (sheetRes.debug) {
-                dbg('--- DEBUG ---');
-                dbg('variants: ' + JSON.stringify(sheetRes.debug.variants || []));
-                dbg('searchedSheets: ' + sheetRes.debug.searchedSheets);
-                dbg('sheets: ' + JSON.stringify(sheetRes.debug.sheetNamesFound || []));
-                (sheetRes.debug.samples || []).forEach(s => dbg('  ' + s));
-                dbg('--- จบ DEBUG ---');
-              }
-            }
-          } catch(sheetErr) {
-            f.sheetStatus = `เชื่อมต่อ Sheet ผิดพลาด: ${sheetErr.message}`;
-            dbg(`Sheet exception: ${sheetErr.message}`);
-          }
-          render();
-        }
-      } else {
-        f.status = 'error';
-        dbg(`ผิดพลาดจากเซิร์ฟเวอร์: ${resData.message}`);
-        render();
-      }
-    } catch (err) {
-      f.status = 'error';
-      dbg(`เกิดข้อผิดพลาด: ${err.message}`);
-      render();
-    }
-  }
-  dbg('--- จบการประมวลผลทั้งหมด ---');
-});
-
-updateUIFromSettings(SETTINGS);
-dbg('✓ ระบบพร้อมทำงาน (ปี 2570)');
+const settings_overlay=document.getElementById('settings-overlay');
+document.getElementById('btn-settings-toggle').onclick=()=>settings_overlay.classList.add('active');
+document.getElementById('btn-close-settings').onclick=()=>settings_overlay.classList.remove('active');
+settings_overlay.onclick=e=>{if(e.target===settings_overlay)settings_overlay.classList.remove('active');};
+document.getElementById('btn-settings-save').onclick=()=>{
+  const n={webAppUrl:document.getElementById('setting-web-app-url').value.trim(),sheetId:document.getElementById('setting-sheet-id').value.trim(),folderId:document.getElementById('setting-folder-id').value.trim(),gregorianYear:parseInt(document.getElementById('setting-gregorian-year').value)||2027,buddhistYear:parseInt(document.getElementById('setting-buddhist-year').value)||2570,monthNames:[],colSearch:(document.getElementById('setting-col-search').value.trim()||'D').toUpperCase(),colUrl:(document.getElementById('setting-col-url').value.trim()||'S').toUpperCase()};
+  for(let i=0;i<12;i++)n.monthNames.push(document.getElementById('setting-month-'+i).value.trim());
+  saveSettings(n);Object.assign(SETTINGS,n);updateUIFromSettings(SETTINGS);
+  const a=document.getElementById('alert-save-success');a.classList.add('show');setTimeout(()=>a.classList.remove('show'),2000);setTimeout(()=>settings_overlay.classList.remove('active'),800);dbg('✓ บันทึกการตั้งค่า');
+};
+document.getElementById('btn-settings-reset').onclick=()=>{if(confirm('รีเซ็ตทั้งหมด?'))resetSettings();};
+let SETTINGS=loadSettings();
+const MONTHS=['01_มกราคม','02_กุมภาพันธ์','03_มีนาคม','04_เมษายน','05_พฤษภาคม','06_มิถุนายน','07_กรกฎาคม','08_สิงหาคม','09_กันยายน','10_ตุลาคม','11_พฤศจิกายน','12_ธันวาคม'];
+let filesArray=[];
+const dropzone=document.getElementById('dropzone'),fileInput=document.getElementById('file-input'),fileList=document.getElementById('file-list'),btnUpload=document.getElementById('btn-upload'),debugLog=document.getElementById('debug-log'),logContainer=document.getElementById('log-container'),swgInput=document.getElementById('swg-number');
+function normalizeSwgNumber(raw){const d=String(raw||'').trim().replace(/\D/g,'');return d?d.padStart(3,'0'):'';}
+function buildSwgFull(raw){const n=normalizeSwgNumber(raw);return n?`ศน.1-${n}/${SETTINGS.gregorianYear}`:'';}
+function dbg(m){debugLog.innerText+=`\n[${new Date().toLocaleTimeString()}] ${m}`;debugLog.scrollTop=debugLog.scrollHeight;}
+function toggleLog(){const b=document.getElementById('btn-toggle-log');if(logContainer.style.display==='block'){logContainer.style.display='none';b.innerHTML='<i class="ti ti-eye"></i> แสดง Logs';}else{logContainer.style.display='block';b.innerHTML='<i class="ti ti-eye-off"></i> ซ่อน Logs';}}
+dropzone.onclick=()=>fileInput.click();
+dropzone.ondragover=e=>{e.preventDefault();dropzone.style.background='#f0f0f0';};
+dropzone.ondragleave=()=>dropzone.style.background='#fafafa';
+dropzone.ondrop=e=>{e.preventDefault();dropzone.style.background='#fafafa';handleFiles(e.dataTransfer.files);};
+fileInput.onchange=()=>handleFiles(fileInput.files);
+function isConvertible(n){return ['docx','doc','txt','odt'].includes(n.split('.').pop().toLowerCase());}
+function getMonthIndex(name){const u=name.toUpperCase();for(let i=0;i<12;i++)if(u.includes(MONTHS[i].split('_')[1].toUpperCase()))return i;const a={'ม.ค.':0,'ก.พ.':1,'มี.ค.':2,'เม.ย.':3,'พ.ค.':4,'มิ.ย.':5,'ก.ค.':6,'ส.ค.':7,'ก.ย.':8,'ต.ค.':9,'พ.ย.':10,'ธ.ค.':11};for(const[k,v]of Object.entries(a))if(name.includes(k))return v;return new Date().getMonth();}
+function getYearTh(name){const m=name.match(/\d{4}/);if(m){const y=+m[0];return y>=2500?y:y+543;}const m2=name.match(/(?:^|\s)(\d{2})(?:\s|$)/);if(m2){const n=+m2[1];if(n>=50&&n<=99)return 2500+n;}return SETTINGS.buddhistYear;}
+function handleFiles(list){for(const file of list){if(!file.size)continue;filesArray.push({file,month:getMonthIndex(file.name),yearTh:getYearTh(file.name),isConvertible:isConvertible(file.name),status:'wait',gdocUrl:null,sheetStatus:null,sheetStatusMsg:null});}render();btnUpload.disabled=!filesArray.length;}
+function render(){fileList.innerHTML='';filesArray.forEach(f=>{const d=document.createElement('div');d.className='file-item';let sc='status-wait',st='รอ';if(f.status==='uploading'){sc='status-uploading';st='กำลังอัปโหลด...';}if(f.status==='success'){sc='status-success';st='สำเร็จ';}if(f.status==='error'){sc='status-error';st='ผิดพลาด';}let link=f.gdocUrl?`<div class="link-box"><a class="gdoc-link" href="${f.gdocUrl}" target="_blank">${f.gdocUrl}</a><button class="btn-copy" onclick="navigator.clipboard.writeText('${f.gdocUrl}')"><i class="ti ti-copy"></i></button></div>`:'';let sh='';if(f.sheetStatus==='ok')sh=`<div class="sheet-status ok"><i class="ti ti-check"></i> อัปเดต Sheet สำเร็จ</div>`;else if(f.sheetStatus==='dup')sh=`<div class="sheet-status dup">${f.sheetStatusMsg||'ซ้ำ'}</div>`;else if(f.sheetStatus==='updating')sh=`<div class="sheet-status updating">กำลังอัปเดต Sheet...</div>`;else if(f.sheetStatus)sh=`<div class="sheet-status err">${f.sheetStatus}</div>`;d.innerHTML=`<div class="file-row"><div class="file-info"><div class="file-name">${f.file.name}</div><div class="file-meta">${(f.file.size/1024).toFixed(1)} KB • ${MONTHS[f.month].split('_')[1]} ${f.yearTh}</div></div><span class="status-badge ${sc}">${st}</span></div>${link}${sh}`;fileList.appendChild(d);});}
+async function updateSheetColumnS(url,swg,mi){const full=buildSwgFull(swg);dbg(`กำลังค้นหา "${full}" ...`);const r=await fetch(SETTINGS.webAppUrl,{method:'POST',body:JSON.stringify({action:'updateSheet',sheetId:SETTINGS.sheetId,swgValue:full,gdocUrl:url,fileMonth:mi})});return r.json();}
+btnUpload.onclick=async()=>{
+  const swg=normalizeSwgNumber(swgInput.value);btnUpload.disabled=true;dbg('--- เริ่ม ---');
+  if(swg&&filesArray.length){dbg(`ตรวจซ้ำ: ${buildSwgFull(swg)}`);try{const r=await fetch(SETTINGS.webAppUrl,{method:'POST',body:JSON.stringify({action:'checkDuplicateSwg',sheetId:SETTINGS.sheetId,swgValue:buildSwgFull(swg),fileMonth:filesArray[0].month})});const d=await r.json();if(d.status==='success'&&d.count>1){if(!confirm(`พบ SWG ซ้ำ ${d.count} แถว ทำต่อไหม?`)){btnUpload.disabled=false;return;}}else dbg('✓ ไม่ซ้ำอันตราย');}catch(e){dbg(`[ข้ามตรวจซ้ำ] ${e.message}`);}}
+  if(swg)dbg(`SWG: ${buildSwgFull(swg)}`);
+  for(const f of filesArray){if(f.status!=='wait')continue;f.status='uploading';render();dbg(`อัปโหลด: ${f.file.name}`);try{const b64=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result.split(',')[1]);r.onerror=rej;r.readAsDataURL(f.file);});const r=await fetch(SETTINGS.webAppUrl,{method:'POST',body:JSON.stringify({name:f.file.name,mimeType:f.file.type||'application/octet-stream',base64:b64,parentId:SETTINGS.folderId,monthName:MONTHS[f.month],yearTh:f.yearTh,isConvertible:f.isConvertible})});const d=await r.json();if(d.status==='success'){f.status='success';f.gdocUrl=d.url;dbg(`สำเร็จ: ${f.file.name}`);render();if(swg&&f.gdocUrl){f.sheetStatus='updating';render();try{const s=await updateSheetColumnS(f.gdocUrl,swg,f.month);if(s.status==='success'){f.sheetStatus='ok';dbg(`อัปเดต Sheet สำเร็จ ${s.row||''}`);}else if(s.status==='duplicate'){f.sheetStatus='dup';f.sheetStatusMsg=s.message;dbg(s.message);}else{f.sheetStatus='อัปเดตไม่สำเร็จ: '+(s.message||'');dbg('Sheet error: '+s.message);if(s.debug){dbg('variants: '+JSON.stringify(s.debug.variants||[]));(s.debug.samples||[]).forEach(x=>dbg('  '+x));}}}catch(e){f.sheetStatus='Sheet ผิดพลาด: '+e.message;dbg(e.message);}render();}}else{f.status='error';dbg('เซิร์ฟเวอร์: '+d.message);render();}}catch(e){f.status='error';dbg('ผิดพลาด: '+e.message);render();}}
+  dbg('--- จบ ---');
+};
+updateUIFromSettings(SETTINGS);dbg('✓ ระบบพร้อมทำงาน (ปี 2570)');
 </script>
 </body>
 </html>
