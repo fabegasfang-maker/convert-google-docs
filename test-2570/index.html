@@ -191,13 +191,19 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
       <div class="setting-group">
         <div class="setting-label"><i class="ti ti-brand-google"></i> Apps Script Web App URL</div>
         <input type="text" id="setting-web-app-url" class="setting-input" placeholder="https://script.google.com/macros/s/..."/>
-        <div class="setting-note">URL ของ Web App (Apps Script ปี 2570) — Sheet ID และ Folder ID ตั้งไว้ใน backend (Code.gs)</div>
+        <div class="setting-note">ลิงค์สำหรับเรียกใช้งาน Google Apps Script โดยตรง</div>
       </div>
 
       <div class="setting-group">
-        <div class="setting-label"><i class="ti ti-key"></i> Token (รหัสเข้าใช้ backend)</div>
-        <input type="password" id="setting-token" class="setting-input" placeholder="ค่าเดียวกับ API_TOKEN ใน Script properties" autocomplete="off"/>
-        <div class="setting-note">เก็บในเครื่องนี้เท่านั้น (localStorage) ห้ามใส่ในโค้ดหรือ commit ลง repo</div>
+        <div class="setting-label"><i class="ti ti-table"></i> Google Sheet ID</div>
+        <input type="text" id="setting-sheet-id" class="setting-input" placeholder="1yqS_G0r9-QWy3-65B6JvnTvUsUMsuFysINV9jIMesr4"/>
+        <div class="setting-note">ID ของ Google Sheet ที่เก็บข้อมูลหลัก</div>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-label"><i class="ti ti-folder"></i> Google Drive Folder ID</div>
+        <input type="text" id="setting-folder-id" class="setting-input" placeholder="1G3pzzHwTg2cbtSXhfaQI13Em89NAEySx"/>
+        <div class="setting-note">ID โฟลเดอร์พื้นฐาน สำหรับจัดเก็บไฟล์ที่อัปโหลด</div>
       </div>
 
       <div class="setting-group">
@@ -210,6 +216,41 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
         <div class="setting-label"><i class="ti ti-calendar-event"></i> ปีพ.ศ. (Buddhist Year)</div>
         <input type="number" id="setting-buddhist-year" class="setting-input" placeholder="2570" min="2500"/>
         <div class="setting-note">ปีพ.ศ. สำหรับชื่อแผ่นงาน (เช่น มกราคม 2570)</div>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-label"><i class="ti ti-list-details"></i> ชื่อแผ่นงาน (Tab Names) - ตามลำดับเดือน</div>
+        <div style="background:#f9f9f9;border-radius:6px;padding:10px;font-size:12px;margin-bottom:8px;">
+          <div style="margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid rgba(0,0,0,0.1);">
+            <strong>จ.ต่อไปนี้ต้องตรงกับชื่อแผ่นงานใน Google Sheet (ลำดับ: ม.ค. - ธ.ค.)</strong>
+          </div>
+          <input type="text" id="setting-month-0" class="setting-input" placeholder="มกราคม 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-1" class="setting-input" placeholder="กุมภาพันธ์ 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-2" class="setting-input" placeholder="มีนาคม 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-3" class="setting-input" placeholder="เมษายน 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-4" class="setting-input" placeholder="พฤษภาคม 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-5" class="setting-input" placeholder="มิถุนายน 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-6" class="setting-input" placeholder="กรกฎาคม 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-7" class="setting-input" placeholder="สิงหาคม 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-8" class="setting-input" placeholder="กันยายน 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-9" class="setting-input" placeholder="ตุลาคม 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-10" class="setting-input" placeholder="พฤศจิกายน 2570" style="margin-bottom:6px;"/>
+          <input type="text" id="setting-month-11" class="setting-input" placeholder="ธันวาคม 2570"/>
+        </div>
+        <div class="setting-note">ต้องตรงกับชื่อแผ่นงานใน Google Sheet ทุกประการ (รวมปี)</div>
+      </div>
+
+      <div class="setting-group">
+        <div class="setting-label"><i class="ti ti-columns"></i> Column References</div>
+        <label style="display:block;font-size:12px;color:#666;margin-bottom:8px;">
+          <strong>คอลัมน์ค้นหา SWG (ปกติคือ D):</strong>
+        </label>
+        <input type="text" id="setting-col-search" class="setting-input" placeholder="D" maxlength="2"/>
+        <label style="display:block;font-size:12px;color:#666;margin-top:10px;margin-bottom:8px;">
+          <strong>คอลัมน์บันทึกลิงค์ (ปกติคือ S):</strong>
+        </label>
+        <input type="text" id="setting-col-url" class="setting-input" placeholder="S" maxlength="2"/>
+        <div class="setting-note">ตัวอักษรคอลัมน์ Excel (A, B, C, ... Z, AA, AB, ฯลฯ)</div>
       </div>
 
       <button class="btn-settings-save" id="btn-settings-save">
@@ -226,45 +267,50 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
 </div>
 
 <script>
-// ===== SETTINGS (ปี 2570) =====
-// Sheet ID / Folder ID / ชื่อแผ่นงาน / คอลัมน์ ถูกกำหนดที่ backend (Code.gs) ที่เดียว
-// Token ให้กรอกในหน้า Settings เท่านั้น ห้ามใส่ในโค้ดนี้
-const SETTINGS_KEY = 'appSettings_2570';
+// ===== DEFAULT SETTINGS ===== 
 const DEFAULT_SETTINGS = {
-  webAppUrl: '',          // วาง URL ของ Web App ปี 2570 ที่นี่ หลัง Deploy (หรือกรอกในหน้า Settings)
-  token: '',
+  webAppUrl: '', // TODO: วาง URL ของ Web App (Apps Script ปี 2570) หลัง Deploy
+  sheetId: '',   // TODO: วาง ID ของ Google Sheet ปี 2570 (ไฟล์ใหม่)
+  folderId: '1v2gXhjCz0s31Z6kgnYgd0w_37K-iL7Z3', // โฟลเดอร์รากของปี 2570
   gregorianYear: 2027,
-  buddhistYear: 2570
+  buddhistYear: 2570,
+  monthNames: [
+    'มกราคม 2570','กุมภาพันธ์ 2570','มีนาคม 2570','เมษายน 2570',
+    'พฤษภาคม 2570','มิถุนายน 2570','กรกฎาคม 2570','สิงหาคม 2570',
+    'กันยายน 2570','ตุลาคม 2570','พฤศจิกายน 2570','ธันวาคม 2570'
+  ],
+  colSearch: 'D',
+  colUrl: 'S'
 };
-const MAX_FILE_MB = 20;   // ต้องตรงกับ CONFIG.MAX_FILE_BYTES ใน Code.gs
 
+// ===== LOAD SETTINGS ===== 
 function loadSettings() {
-  try {
-    const saved = localStorage.getItem(SETTINGS_KEY);
-    return Object.assign({}, DEFAULT_SETTINGS, saved ? JSON.parse(saved) : {});
-  } catch (e) {
-    return Object.assign({}, DEFAULT_SETTINGS);
-  }
+  const saved = localStorage.getItem('appSettings_test2570');
+  return saved ? JSON.parse(saved) : DEFAULT_SETTINGS;
 }
 
 function saveSettings(settings) {
-  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); } catch (e) {}
+  localStorage.setItem('appSettings_test2570', JSON.stringify(settings));
 }
 
 function resetSettings() {
-  try { localStorage.removeItem(SETTINGS_KEY); } catch (e) {}
+  saveSettings(DEFAULT_SETTINGS);
   location.reload();
 }
 
-let SETTINGS = loadSettings();
-
-const MONTHS = ['01_มกราคม','02_กุมภาพันธ์','03_มีนาคม','04_เมษายน','05_พฤษภาคม','06_มิถุนายน','07_กรกฎาคม','08_สิงหาคม','09_กันยายน','10_ตุลาคม','11_พฤศจิกายน','12_ธันวาคม'];
-
 function updateUIFromSettings(settings) {
   document.getElementById('setting-web-app-url').value = settings.webAppUrl;
-  document.getElementById('setting-token').value = settings.token;
+  document.getElementById('setting-sheet-id').value = settings.sheetId;
+  document.getElementById('setting-folder-id').value = settings.folderId;
   document.getElementById('setting-gregorian-year').value = settings.gregorianYear;
   document.getElementById('setting-buddhist-year').value = settings.buddhistYear;
+  document.getElementById('setting-col-search').value = settings.colSearch;
+  document.getElementById('setting-col-url').value = settings.colUrl;
+  
+  for(let i=0; i<12; i++) {
+    document.getElementById('setting-month-' + i).value = settings.monthNames[i];
+  }
+  
   updateYearDisplay(settings.gregorianYear);
 }
 
@@ -273,49 +319,63 @@ function updateYearDisplay(year) {
   document.getElementById('year-display').textContent = year;
 }
 
-function escapeHtml(str) {
-  return String(str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-}
-
-// ===== SETTINGS MODAL EVENTS =====
+// ===== SETTINGS MODAL EVENTS ===== 
 const settings_overlay = document.getElementById('settings-overlay');
 const btn_settings_toggle = document.getElementById('btn-settings-toggle');
 const btn_close_settings = document.getElementById('btn-close-settings');
 const btn_settings_save = document.getElementById('btn-settings-save');
 const btn_settings_reset = document.getElementById('btn-settings-reset');
 
-btn_settings_toggle.addEventListener('click', () => settings_overlay.classList.add('active'));
-btn_close_settings.addEventListener('click', () => settings_overlay.classList.remove('active'));
+btn_settings_toggle.addEventListener('click', () => {
+  settings_overlay.classList.add('active');
+});
+
+btn_close_settings.addEventListener('click', () => {
+  settings_overlay.classList.remove('active');
+});
+
 settings_overlay.addEventListener('click', (e) => {
-  if (e.target === settings_overlay) settings_overlay.classList.remove('active');
+  if(e.target === settings_overlay) {
+    settings_overlay.classList.remove('active');
+  }
 });
 
 btn_settings_save.addEventListener('click', () => {
-  SETTINGS = {
+  const newSettings = {
     webAppUrl: document.getElementById('setting-web-app-url').value.trim(),
-    token: document.getElementById('setting-token').value.trim(),
-    gregorianYear: parseInt(document.getElementById('setting-gregorian-year').value) || DEFAULT_SETTINGS.gregorianYear,
-    buddhistYear: parseInt(document.getElementById('setting-buddhist-year').value) || DEFAULT_SETTINGS.buddhistYear
+    sheetId: document.getElementById('setting-sheet-id').value.trim(),
+    folderId: document.getElementById('setting-folder-id').value.trim(),
+    gregorianYear: parseInt(document.getElementById('setting-gregorian-year').value) || 2027,
+    buddhistYear: parseInt(document.getElementById('setting-buddhist-year').value) || 2570,
+    monthNames: Array.from({length:12}, (_, i) => document.getElementById('setting-month-' + i).value.trim()),
+    colSearch: document.getElementById('setting-col-search').value.trim() || 'D',
+    colUrl: document.getElementById('setting-col-url').value.trim() || 'S'
   };
-  saveSettings(SETTINGS);
-  updateYearDisplay(SETTINGS.gregorianYear);
-  render();
-
-  const okBox = document.getElementById('alert-save-success');
-  okBox.classList.add('show');
-  setTimeout(() => okBox.classList.remove('show'), 3000);
-
+  
+  saveSettings(newSettings);
+  updateYearDisplay(newSettings.gregorianYear);
+  
+  const alert = document.getElementById('alert-save-success');
+  alert.classList.add('show');
+  setTimeout(() => alert.classList.remove('show'), 3000);
+  
   dbg('✓ บันทึกการตั้งค่าสำเร็จ');
-  pingBackend();
 });
 
 btn_settings_reset.addEventListener('click', () => {
-  if (confirm('คุณแน่ใจหรือว่าต้องการรีเซ็ตเป็นค่าเริ่มต้น? (Token ที่บันทึกไว้ในเครื่องนี้จะถูกลบ)')) {
+  if(confirm('คุณแน่ใจหรือว่าต้องการรีเซ็ตเป็นค่าเริ่มต้น?')) {
     resetSettings();
   }
 });
 
-// ===== MAIN APP CODE =====
+// ===== MAIN APP CODE ===== 
+let SETTINGS = loadSettings();
+
+const WEB_APP_URL = SETTINGS.webAppUrl;
+const SHEET_ID = SETTINGS.sheetId;
+const SHEET_TAB_NAMES = SETTINGS.monthNames;
+const MONTHS = ['01_มกราคม','02_กุมภาพันธ์','03_มีนาคม','04_เมษายน','05_พฤษภาคม','06_มิถุนายน','07_กรกฎาคม','08_สิงหาคม','09_กันยายน','10_ตุลาคม','11_พฤศจิกายน','12_ธันวาคม'];
+
 let filesArray = [];
 const dropzone = document.getElementById('dropzone');
 const fileInput = document.getElementById('file-input');
@@ -342,35 +402,6 @@ function toggleLog() {
   }
 }
 
-// เรียก backend (ส่งเป็น text/plain เพื่อไม่ให้เกิด CORS preflight กับ Apps Script)
-async function callApi(payload) {
-  if (!SETTINGS.webAppUrl) throw new Error('ยังไม่ได้ตั้งค่า Web App URL (เปิด Settings)');
-  if (!SETTINGS.token) throw new Error('ยังไม่ได้ตั้งค่า Token (เปิด Settings)');
-  const res = await fetch(SETTINGS.webAppUrl, {
-    method: 'POST',
-    body: JSON.stringify(Object.assign({ token: SETTINGS.token }, payload))
-  });
-  return await res.json();
-}
-
-async function pingBackend() {
-  if (!SETTINGS.webAppUrl || !SETTINGS.token) {
-    dbg('ℹ️ ยังไม่ได้ตั้งค่า Web App URL / Token (เปิด Settings)');
-    return;
-  }
-  try {
-    const r = await callApi({ action: 'ping' });
-    if (r.status === 'success') {
-      const miss = (r.tabsMissing && r.tabsMissing.length) ? ` | ขาดแผ่นงาน: ${r.tabsMissing.join(', ')}` : '';
-      dbg(`✓ เชื่อมต่อ backend สำเร็จ: ชีต "${r.sheetTitle}" พบแผ่นงาน ${r.tabsFound}/12, โฟลเดอร์ราก "${r.rootFolder}"${miss}`);
-    } else {
-      dbg(`✗ backend ตอบกลับผิดพลาด: ${r.message}`);
-    }
-  } catch (err) {
-    dbg(`✗ เชื่อมต่อ backend ไม่ได้: ${err.message}`);
-  }
-}
-
 dropzone.addEventListener('click', () => fileInput.click());
 dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.style.background = '#f0f0f0'; });
 dropzone.addEventListener('dragleave', () => dropzone.style.background = '#fafafa');
@@ -379,7 +410,7 @@ dropzone.addEventListener('drop', (e) => {
   dropzone.style.background = '#fafafa';
   handleFiles(e.dataTransfer.files);
 });
-fileInput.addEventListener('change', () => { handleFiles(fileInput.files); fileInput.value = ''; });
+fileInput.addEventListener('change', () => handleFiles(fileInput.files));
 
 function isConvertible(fileName) {
   const ext = fileName.split('.').pop().toLowerCase();
@@ -388,26 +419,38 @@ function isConvertible(fileName) {
 
 function getMonthIndex(fileName) {
   const nameUpper = fileName.toUpperCase();
-  for (let i = 0; i < MONTHS.length; i++) {
-    if (nameUpper.includes(MONTHS[i].split('_')[1].toUpperCase())) return i;
+  for(let i=0; i<MONTHS.length; i++) {
+    if(nameUpper.includes(MONTHS[i].split('_')[1].toUpperCase())) {
+      return i;
+    }
   }
   return new Date().getMonth();
 }
 
-function handleFiles(files) {
-  for (const file of files) {
-    if (file.size === 0) continue;
-    if (file.size > MAX_FILE_MB * 1024 * 1024) {
-      dbg(`✗ ข้ามไฟล์ "${file.name}": ใหญ่เกิน ${MAX_FILE_MB} MB`);
-      continue;
-    }
+function getYearTh(fileName) {
+  const yearMatch = fileName.match(/\d{4}/);
+  if(yearMatch) {
+    const year = parseInt(yearMatch[0]);
+    if(year >= 2500) return year;
+    return year + 543;
+  }
+  return SETTINGS.buddhistYear;
+}
+
+function handleFiles(fileList) {
+  for(let file of fileList) {
+    if(file.size === 0) continue;
+    
+    const month = getMonthIndex(file.name);
+    const yearTh = getYearTh(file.name);
+    
     filesArray.push({
       file: file,
-      month: getMonthIndex(file.name),
+      month: month,
+      yearTh: yearTh,
       isConvertible: isConvertible(file.name),
       status: 'wait',
       gdocUrl: '',
-      errorMsg: '',
       sheetStatus: null,
       sheetStatusMsg: ''
     });
@@ -418,64 +461,59 @@ function handleFiles(files) {
 function render() {
   fileList.innerHTML = '';
   let hasWait = false;
-
+  
   filesArray.forEach(f => {
-    if (f.status === 'wait') hasWait = true;
-
+    if(f.status === 'wait') hasWait = true;
+    
     const item = document.createElement('div');
     item.className = 'file-item';
-
+    
     let statusTxt = 'รอดำเนินการ', badgeClass = 'status-wait';
-    if (f.status === 'uploading') { statusTxt = 'กำลังส่ง'; badgeClass = 'status-uploading'; }
-    if (f.status === 'success')   { statusTxt = 'สำเร็จ'; badgeClass = 'status-success'; }
-    if (f.status === 'error')     { statusTxt = 'ล้มเหลว'; badgeClass = 'status-error'; }
+    if(f.status === 'uploading') { statusTxt = 'กำลังส่ง'; badgeClass = 'status-uploading'; }
+    if(f.status === 'success')   { statusTxt = 'สำเร็จ'; badgeClass = 'status-success'; }
+    if(f.status === 'error')     { statusTxt = 'ล้มเหลว'; badgeClass = 'status-error'; }
 
     const actionText = f.isConvertible ? 'แปลงเป็น Google Docs' : 'อัปโหลดปกติ';
-    const expectedFolder = `${MONTHS[f.month]} ${SETTINGS.buddhistYear}`;
+    const expectedFolder = `พ.ศ. ${f.yearTh} > ${MONTHS[f.month]}`;
 
     let htmlContent = `
       <div class="file-row">
         <div class="file-info">
-          <span class="file-name">${escapeHtml(f.file.name)}</span>
-          <span class="file-meta"><i class="ti ti-folder"></i> เป้าหมายโฟลเดอร์: ${escapeHtml(expectedFolder)} (${actionText})</span>
+          <span class="file-name">${f.file.name}</span>
+          <span class="file-meta"><i class="ti ti-folder"></i> เป้าหมายโฟลเดอร์: ${expectedFolder} (${actionText})</span>
         </div>
         <span class="status-badge ${badgeClass}">${statusTxt}</span>
       </div>`;
 
-    if (f.status === 'error' && f.errorMsg) {
-      htmlContent += `<div class="sheet-status err"><i class="ti ti-alert-triangle"></i> ${escapeHtml(f.errorMsg)}</div>`;
-    }
-
-    if (f.status === 'success') {
+    if(f.status === 'success') {
       const finalFolderName = f.serverFolderName || expectedFolder;
-      const safeFolderUrl = /^https:\/\//.test(f.serverFolderUrl || '') ? f.serverFolderUrl : '';
       htmlContent += `
         <div class="folder-info-box">
           <i class="ti ti-folder-check" style="color:#2e7d32;"></i> จัดเก็บในโฟลเดอร์:
-          <span style="font-weight:600; color:#1a1a18;">${escapeHtml(finalFolderName)}</span>
-          ${safeFolderUrl ? `<a href="${escapeHtml(safeFolderUrl)}" target="_blank" rel="noopener" class="folder-link"><i class="ti ti-external-link"></i> เปิดโฟลเดอร์</a>` : ''}
+          <span style="font-weight:600; color:#1a1a18;">${finalFolderName}</span>
+          ${f.serverFolderUrl ? `<a href="${f.serverFolderUrl}" target="_blank" class="folder-link"><i class="ti ti-external-link"></i> เปิดโฟลเดอร์</a>` : ''}
         </div>`;
 
-      if (/^https:\/\//.test(f.gdocUrl)) {
+      if(f.gdocUrl) {
         htmlContent += `
           <div class="link-box">
-            <a href="${escapeHtml(f.gdocUrl)}" target="_blank" rel="noopener" class="gdoc-link">
+            <a href="${f.gdocUrl}" target="_blank" class="gdoc-link">
               <i class="ti ti-external-link"></i> เปิดเอกสาร Google Docs
             </a>
-            <button class="btn-copy" data-copy-url="${escapeHtml(f.gdocUrl)}" title="คัดลอกลิงก์">
+            <button class="btn-copy" onclick="copyToClipboard('${f.gdocUrl}', this)" title="คัดลอกลิงก์">
               <i class="ti ti-copy"></i> คัดลอกลิงก์
             </button>
           </div>`;
       }
 
-      if (f.sheetStatus === 'updating') {
-        htmlContent += `<div class="sheet-status updating"><i class="ti ti-loader ti-spin"></i> กำลังอัปเดต Google Sheet คอลัมน์ S...</div>`;
-      } else if (f.sheetStatus === 'ok') {
-        htmlContent += `<div class="sheet-status ok"><i class="ti ti-table-check"></i> ${escapeHtml(f.sheetStatusMsg || 'อัปเดต DashBoard แผนดับไฟ สำเร็จแล้ว')}</div>`;
-      } else if (f.sheetStatus === 'dup') {
-        htmlContent += `<div class="sheet-status dup"><i class="ti ti-alert-circle"></i> ${escapeHtml(f.sheetStatusMsg)}</div>`;
-      } else if (f.sheetStatus) {
-        htmlContent += `<div class="sheet-status err"><i class="ti ti-alert-triangle"></i> ${escapeHtml(f.sheetStatus)}</div>`;
+      if(f.sheetStatus === 'updating') {
+        htmlContent += `<div class="sheet-status updating"><i class="ti ti-loader ti-spin"></i> กำลังอัปเดต Google Sheet คอลัม S...</div>`;
+      } else if(f.sheetStatus === 'ok') {
+        htmlContent += `<div class="sheet-status ok"><i class="ti ti-table-check"></i> อัปเดต DashBoard แผนดับไฟ สำเร็จแล้ว</div>`;
+      } else if(f.sheetStatus === 'dup') {
+        htmlContent += `<div class="sheet-status dup"><i class="ti ti-alert-circle"></i> ${f.sheetStatusMsg}</div>`;
+      } else if(f.sheetStatus && f.sheetStatus !== 'ok' && f.sheetStatus !== 'updating' && f.sheetStatus !== 'dup') {
+        htmlContent += `<div class="sheet-status err"><i class="ti ti-alert-triangle"></i> ${f.sheetStatus}</div>`;
       }
     }
 
@@ -486,11 +524,6 @@ function render() {
   btnUpload.disabled = !hasWait;
 }
 
-fileList.addEventListener('click', (e) => {
-  const btn = e.target.closest('[data-copy-url]');
-  if (btn) copyToClipboard(btn.dataset.copyUrl, btn);
-});
-
 function copyToClipboard(text, btnElement) {
   navigator.clipboard.writeText(text).then(() => {
     btnElement.innerHTML = '<i class="ti ti-check" style="color:#2e7d32;"></i> คัดลอกแล้ว';
@@ -498,109 +531,130 @@ function copyToClipboard(text, btnElement) {
   }).catch(err => console.error('คัดลอกผิดพลาด:', err));
 }
 
+async function updateSheetColumnS(gdocUrl, swgNumber, monthIndex) {
+  const swgFull = `ศน.1-${swgNumber}/${SETTINGS.gregorianYear}`;
+  dbg(`กำลังค้นหา "${swgFull}" เริ่มจากเดือน ${SHEET_TAB_NAMES[monthIndex]} ถอยหลัง...`);
+
+  const payload = {
+    action: 'updateSheet',
+    sheetId: SHEET_ID,
+    swgValue: swgFull,
+    gdocUrl: gdocUrl,
+    fileMonth: monthIndex
+  };
+
+  const response = await fetch(WEB_APP_URL, {
+    method: 'POST',
+    body: JSON.stringify(payload)
+  });
+
+  const data = await response.json();
+  return data;
+}
+
 btnUpload.addEventListener('click', async () => {
+  const parentId = SETTINGS.folderId;
   const swgNumber = swgInput.value.trim();
 
-  if (swgNumber && !/^\d{1,6}$/.test(swgNumber)) {
-    alert('เลขที่ SWG ต้องเป็นตัวเลขเท่านั้น (เช่น 697)');
-    return;
-  }
-  if (!SETTINGS.webAppUrl || !SETTINGS.token) {
-    alert('กรุณาตั้งค่า Web App URL และ Token ในหน้า Settings ก่อน');
-    settings_overlay.classList.add('active');
-    return;
-  }
-
-  const swgFull = swgNumber ? `ศน.1-${swgNumber}/${SETTINGS.gregorianYear}` : '';
   btnUpload.disabled = true;
   dbg('--- เริ่มตรวจสอบข้อมูล ---');
 
-  // ตรวจเลข SWG ก่อนอัปโหลด (backend สแกนทั้ง 12 แผ่นงาน ขอบเขตเดียวกับตอนเขียนลิงก์)
-  if (swgFull) {
-    dbg(`กำลังตรวจสอบเลข SWG: ${swgFull}...`);
+  // ============================================================
+  // ✅ เพิ่มใหม่: ขั้นตอนการตรวจสอบเลข SWG ซ้ำก่อนเริ่มอัปโหลด
+  // ============================================================
+  if (swgNumber && filesArray.length > 0) {
+    // หาเดือนของไฟล์แรกในคิวเพื่อใช้เป็นจุดเริ่มต้นค้นหา
+    const sampleMonthIdx = filesArray[0].month; 
+    const swgFull = `ศน.1-${swgNumber}/${SETTINGS.gregorianYear}`;
+    
+    dbg(`กำลังส่งคำขอตรวจสอบความซ้ำซ้อนของเลข SWG: ${swgFull}...`);
     try {
-      const check = await callApi({ action: 'checkDuplicateSwg', swgValue: swgFull });
-
-      if (check.status !== 'success') {
-        dbg(`✗ ตรวจสอบเลข SWG ไม่สำเร็จ: ${check.message}`);
-        alert(`ตรวจสอบเลข SWG ไม่สำเร็จ: ${check.message}`);
-        btnUpload.disabled = false;
-        return;
-      }
-
-      if (check.count === 0) {
-        if (!confirm(`ไม่พบเลขที่ ${swgFull} ในชีต\n\nต้องการอัปโหลดต่อโดยไม่อัปเดต Dashboard ใช่หรือไม่?`)) {
-          dbg('❌ ผู้ใช้ยกเลิก เพราะไม่พบเลข SWG ในชีต');
-          btnUpload.disabled = false;
-          return;
-        }
-        dbg('⚠ ไม่พบเลข SWG ในชีต ผู้ใช้เลือกอัปโหลดต่อ');
-      } else if (check.count > 1) {
-        const details = check.matches.map(m => `แผ่นงาน "${m.sheet}" แถวที่ ${m.row}`).join('\n');
-        if (!confirm(`[คำเตือน!!] ตรวจพบเลขที่ SWG ซ้ำกัน ${check.count} แถว ในระบบ:\n\n${details}\n\nคุณต้องการอัปโหลดทั้งหมดใช่หรือไม่?`)) {
+      const checkPayload = {
+        action: 'checkDuplicateSwg',
+        sheetId: SHEET_ID,
+        swgValue: swgFull,
+        fileMonth: sampleMonthIdx
+      };
+      
+      const checkResponse = await fetch(WEB_APP_URL, {
+        method: 'POST',
+        body: JSON.stringify(checkPayload)
+      });
+      const checkData = await checkResponse.json();
+      
+      if (checkData.status === 'success' && checkData.count > 1) {
+        let details = checkData.matches.map(m => `แผ่นงาน "${m.sheet}" แถวที่ ${m.row}`).join('\n');
+        let userConfirm = confirm(`[คำเตือน!!] ตรวจพบเลขที่ SWG ซ้ำกัน ${checkData.count} แถว ในระบบ:\n\n${details}\n\nคุณต้องการอัพโหลดทั้งหมดใช่หรือไม่?`);
+        
+        if (!userConfirm) {
           dbg('❌ ผู้ใช้ยกเลิกการทำงานเนื่องจากพบเลข SWG ซ้ำกันในระบบ');
           btnUpload.disabled = false;
-          return;
+          return; // สั่งหยุดทำงานทันที
         }
         dbg('⚠ ผู้ใช้กดยืนยันให้ดำเนินงานต่อ แม้ว่าจะพบเลข SWG ซ้ำกัน');
       } else {
-        dbg('✓ ตรวจสอบเสร็จสิ้น: พบเลข SWG 1 แถว');
+        dbg('✓ ตรวจสอบเสร็จสิ้น: ไม่พบข้อมูลซ้ำซ้อนระดับอันตราย');
       }
     } catch (checkErr) {
-      dbg(`✗ เชื่อมต่อ backend ไม่ได้: ${checkErr.message}`);
-      alert(`เชื่อมต่อ backend ไม่ได้: ${checkErr.message}`);
-      btnUpload.disabled = false;
-      return;
+      dbg(`[ข้ามการเตือนซ้ำ] เกิดข้อผิดพลาดขณะติดต่อเพื่อตรวจสอบตัวซ้ำ: ${checkErr.message}`);
+      // หากเกิดปัญหาการเชื่อมต่อให้ดำเนินงานต่อเผื่อกรณีฉุกเฉิน
     }
   }
 
+  // ============================================================
+  // เริ่มกระบวนการอัปโหลดไฟล์ (โค้ดลูปเดิมของคุณ...)
+  // ============================================================
   dbg('--- เริ่มส่งไฟล์ข้ามเซิร์ฟเวอร์ ---');
-  if (swgFull) dbg(`เลขที่ SWG ที่จะอัปเดต: ${swgFull}`);
+  if(swgNumber) dbg(`เลขที่ SWG ที่จะอัปเดต: ศน.1-${swgNumber}/${SETTINGS.gregorianYear}`);
   else dbg('ไม่ได้กรอกเลขที่ SWG → ข้ามการอัปเดต Google Sheet');
 
-  for (let i = 0; i < filesArray.length; i++) {
+  for(let i=0; i<filesArray.length; i++) {
     const f = filesArray[i];
-    if (f.status !== 'wait') continue;
+    if(f.status !== 'wait') continue;
 
     f.status = 'uploading';
     render();
     dbg(`กำลังประมวลผล: "${f.file.name}"`);
 
     try {
+      const reader = new FileReader();
       const base64Data = await new Promise((resolve, reject) => {
-        const reader = new FileReader();
+        reader.readAsDataURL(f.file);
         reader.onload = () => resolve(reader.result.split(',')[1]);
         reader.onerror = e => reject(e);
-        reader.readAsDataURL(f.file);
       });
 
-      const resData = await callApi({
-        action: 'upload',
+      const payload = {
         name: f.file.name,
-        mimeType: f.file.type || '',
+        mimeType: f.file.type || 'application/octet-stream',
         base64: base64Data,
-        fileMonth: f.month
-      });
+        parentId: parentId,
+        monthName: MONTHS[f.month],
+        yearTh: f.yearTh,
+        isConvertible: f.isConvertible
+      };
 
-      if (resData.status === 'success') {
+      const response = await fetch(WEB_APP_URL, { method: 'POST', body: JSON.stringify(payload) });
+      const resData = await response.json();
+
+      if(resData.status === 'success') {
         f.status = 'success';
         f.gdocUrl = resData.url;
-        f.serverFolderName = resData.folderName;
-        f.serverFolderUrl = resData.folderUrl;
+        if(resData.folderName) f.serverFolderName = resData.folderName;
+        if(resData.folderUrl) f.serverFolderUrl = resData.folderUrl;
         dbg(`สำเร็จ! สิ้นสุดการประมวลผล: ${f.file.name}`);
         render();
 
-        if (swgFull && f.gdocUrl) {
+        if(swgNumber && f.gdocUrl) {
           f.sheetStatus = 'updating';
           render();
           try {
-            const sheetRes = await callApi({ action: 'updateSheet', swgValue: swgFull, gdocUrl: f.gdocUrl });
-            if (sheetRes.status === 'success') {
+            const sheetRes = await updateSheetColumnS(f.gdocUrl, swgNumber, f.month);
+            if(sheetRes.status === 'success') {
               f.sheetStatus = 'ok';
-              f.sheetStatusMsg = `อัปเดต DashBoard แผนดับไฟ สำเร็จแล้ว (${sheetRes.message})`;
-              dbg(`อัปเดต Sheet สำเร็จ: ${sheetRes.message} (ค้น ${sheetRes.searchedSheets} แผ่น)`);
-              (sheetRes.details || []).forEach(d => dbg(`  • แผ่น "${d.sheet}" แถวที่ ${d.row} (${d.actionE})`));
-            } else if (sheetRes.status === 'duplicate') {
+              let debugInfo = sheetRes.actionE ? ` [สถานะ E: ${sheetRes.actionE}, ตรวจเจอลิงก์: ${sheetRes.debugLink}]` : '';
+              dbg(`อัปเดต Sheet คอลัม S สำเร็จ! แผ่น "${sheetRes.sheet}" แถวที่ ${sheetRes.row} (ค้น ${sheetRes.searchedSheets} แผ่น)${debugInfo}`);
+            } else if(sheetRes.status === 'duplicate') {
               f.sheetStatus = 'dup';
               f.sheetStatusMsg = sheetRes.message;
               dbg(`แจ้งเตือน: ${sheetRes.message}`);
@@ -608,21 +662,20 @@ btnUpload.addEventListener('click', async () => {
               f.sheetStatus = `อัปเดต Sheet ไม่สำเร็จ: ${sheetRes.message || 'ไม่ทราบสาเหตุ'}`;
               dbg(`Sheet error: ${sheetRes.message}`);
             }
-          } catch (sheetErr) {
+          } catch(sheetErr) {
             f.sheetStatus = `เชื่อมต่อ Sheet ผิดพลาด: ${sheetErr.message}`;
             dbg(`Sheet exception: ${sheetErr.message}`);
           }
           render();
         }
+
       } else {
         f.status = 'error';
-        f.errorMsg = resData.message || 'ไม่ทราบสาเหตุ';
         dbg(`ผิดพลาดจากฝั่งเซิร์ฟเวอร์: ${resData.message}`);
         render();
       }
     } catch (err) {
       f.status = 'error';
-      f.errorMsg = err.message;
       dbg(`เกิดข้อผิดพลาดในการยิง API: ${err.message}`);
       render();
     }
@@ -630,10 +683,9 @@ btnUpload.addEventListener('click', async () => {
   dbg('--- จบการประมวลผลทั้งหมด ---');
 });
 
-// ===== INITIALIZE =====
+// ===== INITIALIZE ===== 
 updateUIFromSettings(SETTINGS);
-dbg('✓ ระบบพร้อมทำงาน (โหลดค่าจาก localStorage)');
-pingBackend();
+dbg('✓ ระบบพร้อมทำงาน (ดึงค่าจาก localStorage)');
 </script>
 </body>
 </html>
