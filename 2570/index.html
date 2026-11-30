@@ -191,8 +191,8 @@ const DEFAULT_SETTINGS = {
   colSearch: 'D',
   colUrl: 'S'
 };
-function loadSettings(){const s=localStorage.getItem('appSettings_2570');return s?JSON.parse(s):DEFAULT_SETTINGS;}
-function saveSettings(s){localStorage.setItem('appSettings_2570',JSON.stringify(s));}
+function loadSettings(){const s=localStorage.getItem('appSettings_2570_v2');return s?JSON.parse(s):DEFAULT_SETTINGS;}
+function saveSettings(s){localStorage.setItem('appSettings_2570_v2',JSON.stringify(s));}
 function resetSettings(){saveSettings(DEFAULT_SETTINGS);location.reload();}
 function updateUIFromSettings(s){
   document.getElementById('setting-web-app-url').value=s.webAppUrl;

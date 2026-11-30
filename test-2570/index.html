@@ -269,7 +269,7 @@ h1{font-size:20px;font-weight:500;margin-bottom:1.5rem;color:#1a1a18;display:fle
 <script>
 // ===== DEFAULT SETTINGS ===== 
 const DEFAULT_SETTINGS = {
-  webAppUrl: 'https://script.google.com/macros/s/AKfycbwKAB2g7H1rUoj3umtq7dDSqgNNwRS7wDhnEhOwL8YAGrNnaD6vif-vHQNgmxUuxXdkEw/exec',
+  webAppUrl: 'https://script.google.com/macros/s/AKfycbx2nrjJjBDVrXLY_FrVyrJLJQ0XkrC9la-MgfnTwBQhWExZYyfXt-0Brp7E1g8K9shbmA/exec',
   sheetId: '1odWjpYapmUu__1agWj0rOmtLvrMrsGKka819BXGOwMM',
   folderId: '1v2gXhjCz0s31Z6kgnYgd0w_37K-iL7Z3',
   gregorianYear: 2027,
@@ -284,12 +284,12 @@ const DEFAULT_SETTINGS = {
 };
 
 function loadSettings() {
-  const saved = localStorage.getItem('appSettings_test2570');
+  const saved = localStorage.getItem('appSettings_test2570_v2');
   return saved ? JSON.parse(saved) : DEFAULT_SETTINGS;
 }
 
 function saveSettings(settings) {
-  localStorage.setItem('appSettings_test2570', JSON.stringify(settings));
+  localStorage.setItem('appSettings_test2570_v2', JSON.stringify(settings));
 }
 
 function resetSettings() {
